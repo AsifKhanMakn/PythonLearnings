@@ -20,15 +20,6 @@ Welcome to my Python repository! This space serves as a daily log of my progress
 
 ---
 
-## 📅 Daily Progress Log
-
-| Day | Topic | Key Takeaways | Link |
-| :--- | :--- | :--- | :--- |
-| **Day 1** | Git & GitHub Setup | Connected VS Code to GitHub. | [View Code](./Day_01/) |
-| **Day 2** | Variables & Input | Learned how to take user input. | [View Code](./Day_02/) |
-| **Day 3** | Logic Gates | Practicing `if` and `else` statements. | [View Code](./Day_03/) |
-
----
 
 ## 🛠️ Tech Stack & Tools
 
